@@ -1,5 +1,7 @@
 # PR & Docs Polish Agent Skill
 
+[![CI](https://github.com/nazaa-arch/pr-docs-polish-agent-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/pr-docs-polish-agent-skill/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Local web preview, deterministic linter, and Agent Skill (`SKILL.md`) for polishing coding-agent Pull Request descriptions and documentation before posting to GitHub or Slack.
 
 ## Tujuan
